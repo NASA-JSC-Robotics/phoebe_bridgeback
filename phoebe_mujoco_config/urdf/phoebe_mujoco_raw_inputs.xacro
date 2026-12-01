@@ -69,7 +69,7 @@
                 <xacro:if value="${left_hand_type == 'hande'}">
                     <instance name="${tf_prefix}left_finger_pid">
                         <config key="kp" value="100000"/>
-                        <config key="ki" value="0"/>
+                        <config key="ki" value="100000"/>
                         <config key="kd" value="750"/>
                         <config key="imax" value="185"/>
                         <!-- on hw, the recorded velocity is roughly this at a 0.5 velocity scale -->
@@ -79,7 +79,7 @@
                 <xacro:if value="${right_hand_type == 'hande'}">
                     <instance name="${tf_prefix}right_finger_pid">
                         <config key="kp" value="100000"/>
-                        <config key="ki" value="0"/>
+                        <config key="ki" value="100000"/>
                         <config key="kd" value="750"/>
                         <config key="imax" value="185"/>
                         <!-- on hw, the recorded velocity is roughly this at a 0.5 velocity scale -->
