@@ -124,6 +124,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0009</param>
     </joint>
     <joint name="${tf_prefix}left_ur_arm_shoulder_lift_joint">
       <command_interface name="position"/>
@@ -134,6 +135,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0003</param>
     </joint>
     <joint name="${tf_prefix}left_ur_arm_elbow_joint">
       <command_interface name="position"/>
@@ -144,6 +146,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}left_ur_arm_wrist_1_joint">
       <command_interface name="position"/>
@@ -154,6 +157,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}left_ur_arm_wrist_2_joint">
       <command_interface name="position"/>
@@ -164,6 +168,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}left_ur_arm_wrist_3_joint">
       <command_interface name="position"/>
@@ -174,6 +179,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0009</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_shoulder_pan_joint">
       <command_interface name="position"/>
@@ -184,6 +190,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0009</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_shoulder_lift_joint">
       <command_interface name="position"/>
@@ -194,6 +201,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0003</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_elbow_joint">
       <command_interface name="position"/>
@@ -204,6 +212,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_wrist_1_joint">
       <command_interface name="position"/>
@@ -214,6 +223,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_wrist_2_joint">
       <command_interface name="position"/>
@@ -224,6 +234,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.001</param>
     </joint>
     <joint name="${tf_prefix}right_ur_arm_wrist_3_joint">
       <command_interface name="position"/>
@@ -234,6 +245,7 @@
       </state_interface>
       <state_interface name="velocity"/>
       <state_interface name="effort"/>
+      <param name="velocity_noise_stddev">0.0009</param>
     </joint>
 
     <!-- In normal modes we command the wheel joints directly as joints. -->
